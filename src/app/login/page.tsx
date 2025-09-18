@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -72,6 +71,16 @@ export default function LoginPage() {
         >
           {loading ? "Logging in..." : "Login"}
         </button>
+
+        <div className="mt-4 text-center">
+          <button
+            type="button"
+            onClick={() => router.push("/login/reset-password")}
+            className="text-sm font-medium text-blue-400 hover:text-blue-500 underline"
+          >
+            Forgot your password?
+          </button>
+        </div>
       </form>
     </div>
   );
