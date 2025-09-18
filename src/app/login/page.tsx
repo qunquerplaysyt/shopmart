@@ -72,13 +72,21 @@ export default function LoginPage() {
           {loading ? "Logging in..." : "Login"}
         </button>
 
-        <div className="mt-4 text-center">
+        <div className="mt-6 flex flex-col items-center gap-4">
           <button
             type="button"
             onClick={() => router.push("/login/reset-password")}
             className="text-sm font-medium text-blue-400 hover:text-blue-500 underline"
           >
             Forgot your password?
+          </button>
+
+          <button
+            type="button"
+            onClick={() => router.push("/login/register")}
+            className="text-sm font-medium text-yellow-400 hover:text-yellow-500 underline"
+          >
+            Don’t have an account? Sign up
           </button>
         </div>
       </form>
