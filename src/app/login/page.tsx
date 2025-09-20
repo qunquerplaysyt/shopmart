@@ -86,7 +86,7 @@ export default function LoginPage() {
             onClick={() => router.push("/login/register")}
             className="text-sm font-medium text-yellow-400 hover:text-yellow-500 underline"
           >
-            Don’t have an account? Sign up
+            Don't have an account? Sign up
           </button>
         </div>
       </form>
